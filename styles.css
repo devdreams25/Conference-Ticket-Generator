@@ -1,0 +1,344 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('background-img.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Header logo */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+    padding: 10px 12px;
+    gap: 10px;
+}
+
+header img {
+    width: 25px;
+    height: 25px;
+}
+
+header h2 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+/* Headline text */
+.hero-headline {
+    text-align: center;
+    margin: 40px auto;
+    max-width: 600px;
+    letter-spacing: 1px;
+    font-family: monospace;
+}
+
+.hero-headline h1 {
+    text-transform: capitalize;
+    font-size: 2.4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-headline p {
+    color: #ccc;
+}
+
+/* Upload image */
+.upload-wrapper,
+.form-container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    font-family: monospace;
+    margin: 20px auto;
+}
+
+.upload-title {
+    font-size: 0.9rem;
+    color: #ccc;
+    text-align: left;
+}
+
+.upload-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 30px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.04);
+    transition: all 0.3s ease;
+    margin: 10px auto;
+}
+
+.upload-box:hover {
+    border-color: #ff7a6e;
+    background: rgba(255, 122, 110, 0.08);
+}
+
+.upload-icon {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 10px;
+    background: #ff7a6e;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a0033;
+    font-size: 18px;
+}
+
+.upload-box p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+small,
+small i {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.7;
+    text-align: left;
+}
+
+/* Form */
+.form-context {
+    margin: 20px auto;
+    text-align: left;
+}
+
+.form-container .field-label {
+    display: flex;
+    flex-direction: column;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+.form-container input {
+    border: 1px solid #ccc;
+    background: rgba(255, 255, 255, 0.04);
+    width: 100%;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 6px auto 14px;
+    color: #fff;
+}
+
+.form-container button {
+    background: #ff7a6e;
+    color: #000;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    width: 100%;
+    font-family: monospace;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.form-container button:hover {
+    background-color: #eb5a4d;
+}
+
+@media (max-width: 768px) {
+    .hero-headline h1 {
+        font-size: 1.8rem;
+    }
+}
+
+/* TICKET SUCCESS LAYOUT */
+.ticket-success {
+    width: 100%;
+    max-width: 720px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.success-headline {
+    max-width: 900px;
+    margin: 0 auto 4rem;
+}
+
+.success-headline h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* GRADIENT TEXT*/
+.gradient-text {
+    background: linear-gradient(90deg, #ff8c6b, #fcc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.ticket-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+.ticket-left img {
+    width: 25px;
+}
+/* EMAIL TEXT */
+.ticket-email {
+    max-width: 520px;
+    margin: 0 auto 2rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* TICKET CARD */
+.ticket-card {
+    display: flex;
+    background: linear-gradient(135deg,
+            rgba(3, 2, 21, 1),
+            rgba(255, 255, 255, 0.15));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 0;
+    overflow: visible;
+    color: #fff;
+    border-top: none;
+    border-bottom: none;
+    position: relative;
+    margin: 0 15px;
+}
+
+/* Scalloped edges on left side */
+.ticket-card::before {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 0;
+    bottom: 0;
+    width: 12px;
+    background: 
+        repeating-radial-gradient(
+            circle at 50% 0,
+            transparent 0,
+            transparent 8px,
+            rgb(48, 47, 70) 8px,
+            rgba(3, 2, 21, 1) 10px
+        );
+    background-size: 12px 16px;
+    border: 2px solid #fccc;
+    border-right: none;
+    z-index: 1;
+}
+
+/* Scalloped edges on right side */
+.ticket-card::after {
+    content: '';
+    position: absolute;
+    right: -12px;
+    top: 0;
+    bottom: 0;
+    width: 12px;
+    background: 
+        repeating-radial-gradient(
+            circle at 50% 0,
+            transparent 0,
+            transparent 8px,
+            rgba(3, 2, 21, 1) 8px,
+            rgba(3, 2, 21, 1) 10px
+        );
+    background-size: 12px 16px;
+    border: 2px solid #fccc;
+    border-left: none;
+    z-index: 1;
+}
+
+.ticket-left {
+    flex: 1;
+    padding: 1.5rem;
+    text-align: left;
+    position: relative;
+}
+
+/* Perforated line between ticket sections */
+.ticket-left::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: repeating-linear-gradient(
+        to bottom,
+        #ccc 0px,
+        #fcc 4px,
+        transparent 4px,
+        transparent 8px
+    );
+    border-right: 1px dashed #fcc;
+}
+.ticket-left h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+.ticket-left small {
+    opacity: 0.7;
+    margin-left: 2rem;
+}
+
+.ticket-user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.ticket-user img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ticket-user p {
+    margin: 0 auto 5px;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.ticket-user span {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* TICKET NUMBER (Stub Section) */
+.ticket-right {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    background: rgba(235, 255, 255, 0.05);
+    min-width: 80px;
+    position: relative;
+}
+.ticket-right span {
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    opacity: 0.9;
+    font-weight: 500;
+}

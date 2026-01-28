@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference Ticket Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!--Header Logo-->
+    <header>
+        <img src="logo.png" alt="Coding Conf Logo">
+        <h2>Coding Conf</h2>
+    </header>
+
+    <!--Headline-->
+    <div class="hero-section">
+        <div class="hero-headline">
+            <h1>Your journey to coding conf 2025 starts here!</h1>
+            <p>Secure your spot at next year's biggest coding conference.</p>
+        </div>
+
+        <!--Form-->
+        <div class="form-container">
+            <form class="form-context" action="" method="POST">
+
+                <!--Upload-->
+                <div class="upload-wrapper">
+                    <p class="upload-title">Upload Avatar</p>
+                    <label for="avatar" class="upload-box" tabindex="0">
+                        <div class="upload-icon">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </div>
+                        <p id="uploadText">Drag and drop or click to upload</p>
+                    </label>
+
+                    <input type="file" id="avatar" accept="image/png, image/jpeg" hidden />
+
+                    <small><i class="fa-solid fa-circle-exclamation"></i> Upload your photo (JPG or PNG,
+                        max-size:500KB).</small>
+                </div>
+
+                <!--Full Name-->
+                <label class="field-label" for="full_name">Full Name
+                    <input type="text" id="full_name" name="full_name" required>
+                </label>
+                <p class="error" id="nameError" aria-live="polite"></p>
+                <!--Email Address-->
+                <label class="field-label" for="email_address">Email Address
+                    <input type="email" id="email_address" name="email_address" placeholder="example@email.com">
+                </label>
+                <p class="error" id="emailError" aria-live="polite"></p>
+                <!--Github Username-->
+                <label class="field-label" for="username">Github Username
+                    <input type="text" id="username" name="username" placeholder="@yourusername" required>
+                </label>
+                <p class="error" id="githubError" aria-live="polite"></p>
+                <button>Generate My Ticket</button>
+            </form>
+
+            <!--Generater Ticket-->
+            <section id="ticket" hidden></section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
